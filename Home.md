@@ -6,7 +6,7 @@ It's a minimized version of the Atom-BBC-I/O ports board. This board has:
 * Two 1MHz bus ports
 * Power connectors for the 1MHz peripherals
 
-The board is completely without programmable parts (only two 74LS138 for decoding) and no SMD parts. So it's easy to build. There are several jumpers on the board:
+The board is completely build without programmable parts (only two 74LS138 for decoding) and no SMD parts. So it's easy to build. There are several jumpers on the board:
 
 * BLK0 / BLKB jumper: the Atom 2k15 has a BLKB signal on the expansion connector while the standard Atom and FPGAtom (Atom2k18) have a BLK0 signal. With this jumper you can select whether there is a BLK0 or BLKB. In case of BLKB you can leave out U1. I intended to have the FPGAtom also with a BLKB signal but it happens to have a BLK0. This might change for my Atom as I intended to use BLKB for simpler decoding logic in the I/O space.
 * nPGFC/nPGFD jumpers: each 1 MHz bus can have it's own address space. With these jumpers you can select the 256 byte I/O blocks for each bus. Due to the construction it is not possible to select the same address space for PGFC and PGFD on one bus, however it is possible and allowed to assign the same address space to both buses.
